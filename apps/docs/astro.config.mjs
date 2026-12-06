@@ -1,10 +1,12 @@
 import tailwindcss from "@tailwindcss/vite";
+import sitemap from "@astrojs/sitemap";
 import starlight from "@astrojs/starlight";
 import { defineConfig } from "astro/config";
 import starlightTypeDoc, { typeDocSidebarGroup } from "starlight-typedoc";
 
 import { publishedEntries } from "../../packages/distillate/scripts/entries.mjs";
 
+import { indexed } from "./indexing.mjs";
 import { site } from "./site.mjs";
 
 export default defineConfig({
@@ -13,6 +15,9 @@ export default defineConfig({
     plugins: [tailwindcss()],
   },
   integrations: [
+    // Starlight adds a plain sitemap only when none is configured, so this one
+    // replaces it.
+    sitemap({ filter: (page) => indexed(new URL(page).pathname) }),
     starlight({
       title: "distillate",
       customCss: ["./src/styles/global.css"],
@@ -101,6 +106,7 @@ export default defineConfig({
       // route emits for src/content/docs/404.md, and Astro 7 warns on the
       // conflict. Dropping Starlight's route leaves the authored page.
       disable404Route: true,
+      routeMiddleware: "./src/routeData.ts",
       // The teaching path: start here, then guides, then reference. Supporting
       // material follows, and the generated API tree is last.
       sidebar: [
