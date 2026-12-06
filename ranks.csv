@@ -2199,3 +2199,53 @@ date,source,query,name,rank,score,downloads
 2026-12-05,github,quantile sketch,akshay-xp/distillate,39,,
 2026-12-05,downloads,,distillate,,,1458
 2026-12-05,downloads,,@distillate/hyperloglog,,,20
+2026-12-06,npm,bloom filter,distillate,16,296.921,1423
+2026-12-06,npm,bloom filter,@distillate/hyperloglog,,,
+2026-12-06,npm,blocked bloom filter,distillate,1,296.768,1423
+2026-12-06,npm,blocked bloom filter,@distillate/hyperloglog,,,
+2026-12-06,npm,scalable bloom filter,distillate,1,277.124,1423
+2026-12-06,npm,scalable bloom filter,@distillate/hyperloglog,,,
+2026-12-06,npm,cuckoo filter,distillate,2,239.193,1423
+2026-12-06,npm,cuckoo filter,@distillate/hyperloglog,,,
+2026-12-06,npm,binary fuse filter,distillate,1,261.064,1423
+2026-12-06,npm,binary fuse filter,@distillate/hyperloglog,,,
+2026-12-06,npm,hyperloglog,distillate,7,181.071,1423
+2026-12-06,npm,hyperloglog,@distillate/hyperloglog,4,277.249,25
+2026-12-06,npm,theta sketch,distillate,1,241.677,1423
+2026-12-06,npm,theta sketch,@distillate/hyperloglog,120,38.279,25
+2026-12-06,npm,count-min sketch,distillate,5,296.881,1423
+2026-12-06,npm,count-min sketch,@distillate/hyperloglog,52,54.787,25
+2026-12-06,npm,top-k,distillate,4,151.885,1423
+2026-12-06,npm,top-k,@distillate/hyperloglog,,,
+2026-12-06,npm,kll sketch,distillate,1,285.122,1423
+2026-12-06,npm,kll sketch,@distillate/hyperloglog,85,38.279,25
+2026-12-06,npm,ddsketch,distillate,3,197.053,1423
+2026-12-06,npm,ddsketch,@distillate/hyperloglog,,,
+2026-12-06,npm,minhash,distillate,4,191.104,1423
+2026-12-06,npm,minhash,@distillate/hyperloglog,,,
+2026-12-06,npm,riblt,distillate,3,183.735,1423
+2026-12-06,npm,riblt,@distillate/hyperloglog,,,
+2026-12-06,npm,probabilistic data structures,distillate,4,300.767,1423
+2026-12-06,npm,probabilistic data structures,@distillate/hyperloglog,,,
+2026-12-06,npm,sketch,distillate,39,214.753,1423
+2026-12-06,npm,sketch,@distillate/hyperloglog,,,
+2026-12-06,npm,quantile sketch,distillate,5,235.440,1423
+2026-12-06,npm,quantile sketch,@distillate/hyperloglog,151,38.279,25
+2026-12-06,github,bloom filter,akshay-xp/distillate,,,
+2026-12-06,github,blocked bloom filter,akshay-xp/distillate,14,,
+2026-12-06,github,scalable bloom filter,akshay-xp/distillate,62,,
+2026-12-06,github,cuckoo filter,akshay-xp/distillate,,,
+2026-12-06,github,binary fuse filter,akshay-xp/distillate,29,,
+2026-12-06,github,hyperloglog,akshay-xp/distillate,,,
+2026-12-06,github,theta sketch,akshay-xp/distillate,16,,
+2026-12-06,github,count-min sketch,akshay-xp/distillate,238,,
+2026-12-06,github,top-k,akshay-xp/distillate,,,
+2026-12-06,github,kll sketch,akshay-xp/distillate,9,,
+2026-12-06,github,ddsketch,akshay-xp/distillate,53,,
+2026-12-06,github,minhash,akshay-xp/distillate,,,
+2026-12-06,github,riblt,akshay-xp/distillate,19,,
+2026-12-06,github,probabilistic data structures,akshay-xp/distillate,,,
+2026-12-06,github,sketch,akshay-xp/distillate,,,
+2026-12-06,github,quantile sketch,akshay-xp/distillate,39,,
+2026-12-06,downloads,,distillate,,,1062
+2026-12-06,downloads,,@distillate/hyperloglog,,,30
